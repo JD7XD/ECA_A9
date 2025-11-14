@@ -1,0 +1,39 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/mglocadmin/plankton_ws/install/uuv_world_ros_plugins/include/**",
+        "/home/mglocadmin/plankton_ws/install/uuv_world_ros_plugins_msgs/include/**",
+        "/home/mglocadmin/plankton_ws/install/uuv_world_plugins/include/**",
+        "/home/mglocadmin/plankton_ws/install/uuv_thruster_manager/include/**",
+        "/home/mglocadmin/plankton_ws/install/uuv_sensor_ros_plugins/include/**",
+        "/home/mglocadmin/plankton_ws/install/uuv_sensor_ros_plugins_msgs/include/**",
+        "/home/mglocadmin/plankton_ws/install/uuv_gazebo_ros_plugins/include/**",
+        "/home/mglocadmin/plankton_ws/install/uuv_gazebo_ros_plugins_msgs/include/**",
+        "/home/mglocadmin/plankton_ws/install/uuv_gazebo_plugins/include/**",
+        "/home/mglocadmin/plankton_ws/install/uuv_control_msgs/include/**",
+        "/home/mglocadmin/plankton_ws/install/uuv_auv_control_allocator/include/**",
+        "/home/mglocadmin/ws_ws/install/robot_localization/include/**",
+        "/home/mglocadmin/ws_ws/install/geodesy/include/**",
+        "/home/mglocadmin/ws_ws/install/geographic_msgs/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/mglocadmin/plankton_ws/src/Plankton/uuv_gazebo_plugins/uuv_gazebo_plugins/include/**",
+        "/home/mglocadmin/plankton_ws/src/Plankton/uuv_gazebo_plugins/uuv_gazebo_ros_plugins/include/**",
+        "/home/mglocadmin/plankton_ws/src/Plankton/uuv_sensor_plugins/uuv_sensor_ros_plugins/include/**",
+        "/home/mglocadmin/plankton_ws/src/Plankton/uuv_world_plugins/uuv_world_plugins/include/**",
+        "/home/mglocadmin/plankton_ws/src/Plankton/uuv_world_plugins/uuv_world_ros_plugins/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

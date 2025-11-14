@@ -1,0 +1,36 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/mglocadmin/plankton_ws/install/uuv_world_ros_plugins_msgs/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_sensor_ros_plugins_msgs/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_control_cascaded_pid/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_assistants/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/plankton_utils/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/ws_ws/install/robot_localization/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/ws_ws/install/geodesy/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/ws_ws/install/geographic_msgs/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/mglocadmin/plankton_ws/install/uuv_world_ros_plugins_msgs/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_trajectory_control/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_thruster_manager/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_sensor_ros_plugins_msgs/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_gazebo_ros_plugins_msgs/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_control_msgs/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_control_cascaded_pid/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_auv_control_allocator/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/uuv_assistants/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/plankton_ws/install/plankton_utils/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/ws_ws/install/robot_localization/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/ws_ws/install/geodesy/local/lib/python3.10/dist-packages",
+        "/home/mglocadmin/ws_ws/install/geographic_msgs/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}

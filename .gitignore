@@ -1,0 +1,8 @@
+nav2_vehicle_control/
+*.zip
+Plankton/build/
+Plankton/install/
+Plankton/log/
+Plankton/uuv_gazebo_worlds/
+
+
